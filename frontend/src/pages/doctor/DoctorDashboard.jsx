@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 // --- Reusable Components ---
 const Sidebar = ({ handleLogout, onAppointmentsClick, onAllPatientsClick }) => (
   <div className="hidden md:flex w-64 bg-slate-900 p-6 flex-col">
-    <h1 className="text-2xl font-bold text-white mb-10">MediCare</h1>
+    <h1 className="text-2xl font-bold text-white mb-10">HealthSync</h1>
     <nav className="flex flex-col space-y-2">
       <a href="#" className="bg-cyan-500 text-white px-4 py-2 rounded-lg">Dashboard</a>
       <button onClick={onAppointmentsClick} className="w-full text-left text-gray-400 hover:bg-slate-700 hover:text-white px-4 py-2 rounded-lg">Appointments</button>

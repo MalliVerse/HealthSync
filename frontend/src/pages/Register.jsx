@@ -175,7 +175,7 @@ const Register = () => {
     <div className="min-h-screen bg-slate-900 flex items-center justify-center p-4 sm:p-6 lg:p-8">
       <div className="w-full max-w-2xl mx-auto bg-slate-800 p-8 sm:p-10 rounded-2xl shadow-lg">
         <div className="text-center mb-10">
-          <h1 className="text-4xl font-bold text-white">Create Your MediCare Account</h1>
+          <h1 className="text-4xl font-bold text-white">Create Your HealthSync Account</h1>
           <p className="text-gray-400 mt-2">Join our platform to manage your healthcare journey.</p>
         </div>
         
